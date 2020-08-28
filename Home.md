@@ -8,19 +8,24 @@
 
 ### Loading the plugins
 
-Before launching the cedar files, you have to load different plugins :
+Before launching the cedar files, you have to load different plugins (All details are within each of the github's plugins webpage) :
 
 [Ros Init Plugin](https://github.com/rouzinho/RosInitCedar)
+Ros script to launch before starting the experiment
 
-[Iterative Boost](https://github.com/rouzinho/IterativeBoost)
+[Slow Boost](https://github.com/rouzinho/SlowBoost)
 
 [Encoder](https://github.com/rouzinho/EncoderDft)
+To get the encder value of the arm
 
 [Motor](https://github.com/rouzinho/Motor.git)
+To publish on a motor topic
 
 [Ros Subscriber](https://github.com/rouzinho/RosSubCedar)
+To receive datas from the motion detector.
 
 [Reward Peak](https://github.com/rouzinho/RewardPeak)
+Create a Gaussian function centered at the current arm position with an amplitude corresponding of the visual value (from the motion detector)
 
 [Motion Detector](https://github.com/rouzinho/MotionDetector)
 The motion detector is a simple python script, it has to be running on the computer running the robot. The script send Float64 over ROS.
