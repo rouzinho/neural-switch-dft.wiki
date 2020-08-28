@@ -1,4 +1,4 @@
-# Autonomous Dynamic Exploration : Motion Learning with Neural Fields
+# Balancing Exploration and Exploitation : A Neurally Inspired Mechanism to Learn Sensorimotor Contingencies
 
 ## Architecture Design
 
