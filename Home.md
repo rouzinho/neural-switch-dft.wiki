@@ -2,13 +2,7 @@
 
 ## Architecture Design
 
-### Exploration with Actions Generation
-
-[[images/explore_complete.png]]
-
-### Exploitation
-
-[[images/exploit.png]]
+![](https://raw.githubusercontent.com/rouzinho/neural-switch-dft/master/architecture_figure.png)
 
 ## Cedar
 
